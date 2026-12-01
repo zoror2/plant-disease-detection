@@ -1,0 +1,28 @@
+# Local Python environment and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.cache
+.pytest_cache/
+
+# Local credentials and editor settings
+.env
+.env.*
+!.env.example
+.aws/
+.codex/
+.agents/
+.vscode/
+.idea/
+
+# Large datasets: keep configuration and source documentation in Git
+**/images/
+**/labels/
+
+# Model weights and generated training output
+*.pt
+*.pth
+*.onnx
+*.h5
+runs/
