@@ -1,0 +1,5 @@
+train: C:/Users/Admin/OneDrive/Desktop/PlantProject/merged_dataset/train/images
+val: C:/Users/Admin/OneDrive/Desktop/PlantProject/merged_dataset/valid/images
+
+nc: 10
+names: ['ArecaPalm', 'Croton', 'Curry', 'Fiddle', 'Hibiscus', 'MoneyPlant', 'PeaceLily', 'Rose', 'Snake_Plant', 'Tomato']

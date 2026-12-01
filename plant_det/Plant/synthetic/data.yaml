@@ -1,0 +1,5 @@
+train: plant_det\Plant\synthetic\train\images
+val: plant_det\Plant\synthetic\valid\images
+
+nc: 10
+names: ['ArecaPalm', 'Croton', 'Curry', 'Fiddle', 'Hibiscus', 'MoneyPlant', 'PeaceLily', 'Rose', 'Snake_Plant', 'Tomato']

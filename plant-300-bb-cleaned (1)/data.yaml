@@ -1,0 +1,5 @@
+train: plant-330-bb-cleaned (1)/train/images
+val: plant-330-bb-cleaned (1)/valid/images 
+
+nc: 10
+names: ['ArecaPalm', 'Croton', 'Curry', 'Fiddle', 'Hibiscus', 'MoneyPlant', 'PeaceLily', 'Rose', 'Snake_Plant', 'Tomato']
